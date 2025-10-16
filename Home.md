@@ -1,1 +1,1 @@
-# IBC Project Design Wiki
+# Introduction
