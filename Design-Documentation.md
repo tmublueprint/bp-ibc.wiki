@@ -23,7 +23,7 @@ End-to-end flow:<br>
 2. When save occurs, API request is sent to individual services responsible
 3. Service performs check and business logic before updating the database with new changes
 
-## Details
+## Frontend Details
 ### Defining editable regions
 
 We plan on building a template for the NPO, then give the option to modify it via our admin-side website builder. In this case, it is important that we define the editable regions of our website. On a high-level, how does this work?<br><br>
@@ -41,3 +41,7 @@ Every page consists of content that we define editable through labels in HTML, t
   "footer.copy": "© 2025 Your NPO"
 }
 `
+
+***
+
+## API Design
