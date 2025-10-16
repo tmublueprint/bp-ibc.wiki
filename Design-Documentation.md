@@ -15,3 +15,11 @@
 
 ### Architecture
 <img width="966" height="795" alt="Screenshot 2025-10-16 at 5 15 14 PM" src="https://github.com/user-attachments/assets/b829dcf7-3d95-487b-ae23-5e237d875fa3" />
+
+***
+
+End-to-end flow:<br>
+1. UI changes happen, changes are stored locally to avoid constant update to the database.
+> We periodically perform an autosave every 30s
+2. When save occurs, API request is sent to individual services responsible
+3. Service performs check and business logic before updating the database with new changes
