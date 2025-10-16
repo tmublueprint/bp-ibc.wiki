@@ -27,5 +27,5 @@ End-to-end flow:<br>
 ### Defining editable regions
 We plan on building a template for the NPO, then give the option to modify it via our admin-side. In this case, it is important that we
 define the editable regions of our website.<br>
-On a high-level, how does this work?<br>
+On a high-level, how does this work?<br><br>
 **Defining our Schema**
