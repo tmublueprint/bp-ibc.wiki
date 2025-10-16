@@ -22,3 +22,10 @@ End-to-end flow:<br>
 1. UI changes happen, changes are stored locally to avoid constant update to the database. (We periodically perform an autosave every 30s)
 2. When save occurs, API request is sent to individual services responsible
 3. Service performs check and business logic before updating the database with new changes
+
+## Details
+### Defining editable regions
+We plan on building a template for the NPO, then give the option to modify it via our admin-side. In this case, it is important that we
+define the editable regions of our website.<br>
+On a high-level, how does this work?<br>
+**Defining our Schema**
