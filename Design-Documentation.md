@@ -7,3 +7,6 @@
 ### What components our app includes:
 
 <img width="748" height="807" alt="Screenshot 2025-10-16 at 5 10 23 PM" src="https://github.com/user-attachments/assets/ea8a3e32-c01c-449b-8b20-635240ec7bae" />
+
+**Color indicator**: Green (high priority for current milestone) -> Red (least priority for current milestone)
+**Milestone**: every 4 month (in this case, our first MVP on February 2026)
