@@ -25,6 +25,19 @@ End-to-end flow:<br>
 
 ## Details
 ### Defining editable regions
-We plan on building a template for the NPO, then give the option to modify it via our admin-side. In this case, it is important that we
-define the editable regions of our website. On a high-level, how does this work?<br><br>
-**Defining our Schema**
+
+We plan on building a template for the NPO, then give the option to modify it via our admin-side website builder. In this case, it is important that we define the editable regions of our website. On a high-level, how does this work?<br><br>
+**Defining our Content JSON Schema**:<br><br>
+Every page consists of content that we define editable through labels in HTML, then when we render edit-mode, we can grab the elements with the editable label on the page. Once we have our element, we can just modify that element's content to whatever we want. Then when we save, update that element's version to indicate the new changes. Since for now we're just editing text, we wouldn't have to worry about nested JSON object.<br><br>
+
+**_Example:_**<br>
+`
+{
+  "head.title": "Together, We Make a Difference",
+  "head.subtitle": "Join our mission.",
+  "mission.heading": "Our Mission",
+  "mission.body": "We support local communities...",
+  "donate.ctaLabel": "Donate Today",
+  "footer.copy": "© 2025 Your NPO"
+}
+`
