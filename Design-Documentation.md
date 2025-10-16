@@ -10,3 +10,8 @@
 
 **Color indicator**: Green (high priority for current milestone) -> Red (least priority for current milestone)<br>
 **Milestone**: every 4 month (in this case, our first MVP on February 2026)
+
+***
+
+### Architecture
+<img width="966" height="795" alt="Screenshot 2025-10-16 at 5 15 14 PM" src="https://github.com/user-attachments/assets/b829dcf7-3d95-487b-ae23-5e237d875fa3" />
