@@ -46,4 +46,31 @@ Every page consists of content that we define editable through labels in HTML, t
 
 ## Page Versioning
 We need to keep track of the versioning of our pages as we edit them, a simple implementation is to just start with 1 and increment it as we go. Every 30 second, we save the latest version, then when we publish our site, we just use the latest version of the page. Now a good question is, do we keep multiple versions? Keeping older versions may increase the total size of our database, a good strategy is to keep it and cleanup every 90 days or so.<br><br>
-**Draft vs Publish**
+**Draft vs Publish**<br><br>
+For simplicity sake, for now we just pick the latest page version (draft) and publish without worrying about reverting versions.
+
+***
+
+## Database Schema
+Now all things considered, a simple schema for our site builder would be:<br><br>
+
+<img width="683" height="504" alt="Screenshot 2025-10-16 at 9 13 46 PM" src="https://github.com/user-attachments/assets/91013b8c-9eff-4584-94fc-0f481b7a9216" />
+
+***
+
+## API Design
+_page_content/update_<br>
+* Method: PUT
+* Path: /api/sites/{site_id}/pages/{page_id}
+* Body: TBD
+* Behavior: update page content and append new version<br><br>
+
+_page/get_<br>
+* Method: GET
+* Path: /api/sites/{site_id}/pages/{page_id}
+* Behavior: return latest content<br><br>
+
+_site/get_<br>
+* Method: GET
+* Path: /api/sites/{site_id}
+* Behavior: return site summary<br><br>
