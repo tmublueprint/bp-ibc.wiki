@@ -44,4 +44,6 @@ Every page consists of content that we define editable through labels in HTML, t
 
 ***
 
-## API Design
+## Page Versioning
+We need to keep track of the versioning of our pages as we edit them, a simple implementation is to just start with 1 and increment it as we go. Every 30 second, we save the latest version, then when we publish our site, we just use the latest version of the page. Now a good question is, do we keep multiple versions? Keeping older versions may increase the total size of our database, a good strategy is to keep it and cleanup every 90 days or so.<br><br>
+**Draft vs Publish**
