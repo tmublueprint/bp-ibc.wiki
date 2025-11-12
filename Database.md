@@ -1,5 +1,5 @@
 # High-Level Overview 
-<img width="1001" height="285" alt="image" src="https://github.com/user-attachments/assets/58af86f4-f733-446a-a0fb-a854a7642c3b" />
+<img width="1001" height="331" alt="image" src="https://github.com/user-attachments/assets/8787a238-ffa8-486e-a7a1-970f34e854db" />
 
 ## Sections Table
 
