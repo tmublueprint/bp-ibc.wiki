@@ -51,7 +51,7 @@ For simplicity sake, for now we just pick the latest page version (draft) and pu
 
 ***
 
-## API Design --> Updating when all endpoints are done do not follow
+## API Design (Incomplete)
 _page_content/update_<br>
 * Method: PUT
 * Path: /api/sites/{site_id}/pages/{page_id}
