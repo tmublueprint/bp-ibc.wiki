@@ -51,8 +51,6 @@ For simplicity sake, for now we just pick the latest page version (draft) and pu
 
 ***
 
-***
-
 ## API Design
 _page_content/update_<br>
 * Method: PUT
