@@ -51,11 +51,6 @@ For simplicity sake, for now we just pick the latest page version (draft) and pu
 
 ***
 
-## Database Schema
-Now all things considered, a simple schema for our site builder would be:<br><br>
-
-<img width="683" height="504" alt="Screenshot 2025-10-16 at 9 13 46 PM" src="https://github.com/user-attachments/assets/91013b8c-9eff-4584-94fc-0f481b7a9216" />
-
 ***
 
 ## API Design
