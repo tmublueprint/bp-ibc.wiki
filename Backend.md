@@ -13,7 +13,7 @@ Sections are made every time an edit is done to a textbox, etc. This is a snapsh
 - created_at: date of creation 
 - content: will be a JSON list of what we want to change (right now it is {text: "", })
 
-### API
+#### API
 - POST
     - path: https://localhost3001/api/sections
     - body: {section object}
