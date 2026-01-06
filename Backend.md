@@ -1,3 +1,4 @@
+> Contact paolo on Discord for explanation/help
 # Text Editing Documentation and Database
 <img width="1001" height="331" alt="image" src="https://github.com/user-attachments/assets/8787a238-ffa8-486e-a7a1-970f34e854db" />
 
