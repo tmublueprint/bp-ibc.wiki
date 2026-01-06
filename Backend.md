@@ -1,6 +1,6 @@
 # Text Editing Documentation and Database
 
-## High-Level Overview 
+## High-Level Overview of Database
 <img width="1001" height="331" alt="image" src="https://github.com/user-attachments/assets/8787a238-ffa8-486e-a7a1-970f34e854db" />
 
 ### Sections Table
@@ -12,6 +12,12 @@ Sections are made every time an edit is done to a textbox, etc. This is a snapsh
 - section_num: the piece of text/section we edit (int we assign to each part)
 - created_at: date of creation 
 - content: will be a JSON list of what we want to change (right now it is {text: "", })
+
+### API
+- POST
+    - path: https://localhost3001/api/sections
+    - body: {section object}
+    - behaviour: creates a section
 
 ### Draft Table
 
@@ -26,7 +32,6 @@ Drafts are a snapshot of sections. This is where we pick what will be published
 - page_num: just the page number
 - page_name: self explanatory 
 
-## API Design
 
 # TBD
 
