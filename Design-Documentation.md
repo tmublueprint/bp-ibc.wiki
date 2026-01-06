@@ -50,20 +50,3 @@ We need to keep track of the versioning of our pages as we edit them, a simple i
 For simplicity sake, for now we just pick the latest page version (draft) and publish without worrying about reverting versions.
 
 ***
-
-## API Design (Incomplete)
-_page_content/update_<br>
-* Method: PUT
-* Path: /api/sites/{site_id}/pages/{page_id}
-* Body: TBD
-* Behavior: update page content and append new version<br><br>
-
-_page/get_<br>
-* Method: GET
-* Path: /api/sites/{site_id}/pages/{page_id}
-* Behavior: return latest content<br><br>
-
-_site/get_<br>
-* Method: GET
-* Path: /api/sites/{site_id}
-* Behavior: return site summary<br><br>
