@@ -56,7 +56,23 @@ Drafts are a snapshot of sections. This is where we pick what will be published
     - body: N/A
     - behaviour: returns singular page object
 
-# TBD
+# Publishing
+<img width="1392" height="609" alt="image" src="https://github.com/user-attachments/assets/60da9ed2-918c-4ab8-a3b6-f3237ea44512" />
 
-## Published Page
+## Client (App)
+- Client is the app we develop and the main point of handling all requests
+- Will communicate with the user/admin of the website, the database and the provider/hosting service of the website
+- Generates all HTML templates, which are then either stored in the database for user manipulation or hosted on the website
+
+## Database
+- Hosted on Firebase 
+- Data from the database is made by the user and called upon by the client for hosting or user manipulation
+
+## Admin (User)
+- Communicates with the client to retrieve HTML templates, which it can later manipulate
+- Stores manipulated templates into the database
+
+## Hosting Service (Not determined yet)
+- Communicates with the client only and publishes the website to the web
+- Upon request, the host will re-generate the website using the templates given to it by the client 
 
