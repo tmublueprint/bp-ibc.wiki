@@ -2,6 +2,8 @@
 # Frontend
 ****Reusable Components****
 
+**Buttons**
+
 refer to ``Button.tsx`` for more information
 
 ****PROPS:****
@@ -36,11 +38,19 @@ refer to ``Button.tsx`` for more information
 <img width="226" height="76" alt="image" src="https://github.com/user-attachments/assets/7da0a65f-8020-422b-bfce-a4ce6227eae5" />
 
 
+**Icons**
+> > This is currently only implemented on adminUI icons. Will eventually be done for all icons in the repo.
+
+Best practices for icons on a frontend is to make them as reusable as possible. For every icon, there are props that can be passed through to modify it without having to add a new icon for the same icon but with different styling.
+
+****PROPS:****
+- `width`: width of the icon (check icon file for default width) (e.g. width={32})
+- `height`: height of the icon (check icon file for default height) (e.g. height={32})
+- `color`: desired colour of icon (e.g. color={'white'} or color={'#000000'})
+- `strokeWidth`: modify the thickness of the icon strokes (e.g. strokeWidth={3})
+> > `strokeWidth` prop only on some icons currently
 
 
-
-
-## Text Editing
 ### Text Editing State Diagram
 ### Text Editing Implementation
 **Context**<br>
